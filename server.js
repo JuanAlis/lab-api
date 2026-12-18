@@ -9,7 +9,7 @@ const server = http.createServer((req, res) => {
     return res.end(JSON.stringify({ status: 'ok' }));
   }
 
-  res.end(JSON.stringify({ message: 'Ciao desde lab-api' }));
+  res.end(JSON.stringify({ message: 'Hola desde lab-api' }));
 });
 
 server.listen(PORT, () => {
